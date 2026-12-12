@@ -1,0 +1,21 @@
+{
+  "experimento": "H5",
+  "politica": "random2",
+  "rho_nom": 0.7,
+  "lam_nom": 280.0,
+  "k_servidores": 4,
+  "ed_sec": 0.01,
+  "tam_r_bytes": 256,
+  "rep": 1,
+  "seed": 50823,
+  "dur_total": 25.0,
+  "warmup": 5.0,
+  "dt_wall": 25.43385957898863,
+  "rho_backends_cgroup": {
+    "api1": 0.8351722999032406,
+    "api2": 0.717592268814663,
+    "api3": 0.7922571852463324,
+    "api4": 0.8117751431267831
+  },
+  "rho_media_cgroup": 0.7891992242727548
+}

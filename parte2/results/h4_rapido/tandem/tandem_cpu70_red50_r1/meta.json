@@ -1,0 +1,91 @@
+{
+  "experimento": "h4",
+  "serie": "tandem",
+  "corrida": "tandem_cpu70_red50_r1",
+  "semilla": 3375178528,
+  "inicio_utc": "2026-11-25T23:54:36.617386+00:00",
+  "fin_utc": "2026-11-25T23:55:03.771171+00:00",
+  "duracion_real_s": 25.48,
+  "cfs_period_us": 10000,
+  "tbf_limit_bytes": 2000000,
+  "tbf_burst_bytes": 32768,
+  "prewarm_generador": 8,
+  "params": {
+    "modo": "fifo",
+    "c_mbit": 25.0,
+    "rho_cpu_nom": 0.7,
+    "rho_red_nom": 0.5,
+    "lam": 70.0,
+    "d_ms": 10.0,
+    "d_s": 0.01,
+    "d_dist": "exp",
+    "r_media_bytes": 21118.37,
+    "r_dist": "exp",
+    "duracion_s": 25.0,
+    "warmup_s": 5.0,
+    "rep": 1
+  },
+  "chequeo_csv": {
+    "total_filas": 1771,
+    "validos_sin_warmup": 1412,
+    "errores_http": 0
+  },
+  "rho_cgroup_api1": 0.77584,
+  "rho_tbf_rbn": 0.51149,
+  "cpu_delta": {
+    "api1": {
+      "usage_usec": 19768515,
+      "user_usec": 17652989,
+      "system_usec": 2115526,
+      "nice_usec": 0,
+      "core_sched.force_idle_usec": 0,
+      "nr_periods": 0,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    },
+    "gen": {
+      "usage_usec": 3125795,
+      "user_usec": 2101691,
+      "system_usec": 1024105,
+      "nice_usec": 0,
+      "core_sched.force_idle_usec": 0,
+      "nr_periods": 0,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    },
+    "r_wan": {
+      "usage_usec": 827,
+      "user_usec": 0,
+      "system_usec": 827,
+      "nice_usec": 0,
+      "core_sched.force_idle_usec": 0,
+      "nr_periods": 0,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    },
+    "r_bn": {
+      "usage_usec": 23367,
+      "user_usec": 15686,
+      "system_usec": 7682,
+      "nice_usec": 0,
+      "core_sched.force_idle_usec": 0,
+      "nr_periods": 0,
+      "nr_throttled": 0,
+      "throttled_usec": 0,
+      "nr_bursts": 0,
+      "burst_usec": 0
+    }
+  },
+  "tbf_delta": {
+    "bytes": 40727600,
+    "pkts": 30273,
+    "dropped": 0,
+    "overlimits": 42441
+  }
+}

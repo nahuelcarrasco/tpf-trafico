@@ -1,0 +1,6 @@
+qdisc tbf 8119: root refcnt 9 rate 10Mbit burst 64Kb/1 mpu 0b lat 786ms linklayer ethernet 
+ Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+qdisc tbf 8119: root refcnt 9 rate 10Mbit burst 64Kb/1 mpu 0b lat 786ms linklayer ethernet 
+ Sent 22870746 bytes 15122 pkt (dropped 0, overlimits 45107 requeues 0) 
+ backlog 0b 0p requeues 0
